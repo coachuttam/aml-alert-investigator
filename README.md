@@ -153,4 +153,4 @@ Week 0 practice fine-tune · Week 1 data and rules baseline · Week 2 first fine
 
 ## Licence
 
-Code: MIT (see LICENSE). The published adapter and dataset are Apache-2.0. The base model, Qwen2.5-1.5B-Instruct, is Apache-2.0 under its own terms.
+Code: Copyright (c) 2026 Uttam Kumar. All rights reserved; shared for viewing and evaluation only (see LICENSE). The published adapter and dataset are Apache-2.0. The base model, Qwen2.5-1.5B-Instruct, is Apache-2.0 under its own terms.
