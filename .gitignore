@@ -10,3 +10,7 @@ data/raw/train.jsonl
 # Analyst decisions are local logs, not part of the repo.
 audit/
 space_build/
+
+Claude outputs/
+local-model.patch
+.DS_Store
