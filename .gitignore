@@ -14,3 +14,6 @@ space_build/
 Claude outputs/
 local-model.patch
 .DS_Store
+
+# Archify diagram sources and review evidence.
+.archify/

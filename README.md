@@ -22,7 +22,8 @@ Docs: [PRD](PRD.md) · [Architecture](ARCHITECTURE.md) · [Design system](DESIGN
 
 The model labels and explains; Python counts. The model never produces a number that is not already in its input, and a check enforces it.
 
-![Architecture diagram](docs/architecture.png)
+![Architecture overview](docs/architecture-overview.png)
+[Open the interactive diagram](https://coachuttam.github.io/aml-alert-investigator/architecture.html)
 
 Green boxes are built. Details are in [ARCHITECTURE.md](ARCHITECTURE.md).
 
